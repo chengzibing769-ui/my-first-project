@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-bg: #F7F6F2;
+  --color-linen-bg: #EFEEE8;
+  --color-olive-primary: #536B57;
+  --color-olive-hover: #425746;
+  --color-sage-secondary: #A9B8A6;
+  --color-terracotta-accent: #C58C70;
+  --color-ink-primary: #373A35;
+  --color-ink-secondary: #85877F;
+  --color-hairline: #DFDDD4;
+  --color-surface: #FFFFFF;
+
+  --font-sans: "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif-en: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+  --font-serif-zh: "Noto Serif SC", "Songti SC", "STSong", serif;
+}
+
+@layer base {
+  html {
+    background-color: #F7F6F2;
+    color: #373A35;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F7F6F2;
+    color: #373A35;
+  }
+}
+
+.font-serif-en {
+  font-family: var(--font-serif-en);
+}
+
+.font-serif-zh {
+  font-family: var(--font-serif-zh);
+}
+
+/* Senior Large Text Mode */
+.senior-large-text {
+  font-size: 1.1875rem;
+  line-height: 1.75;
+}
+
+.senior-large-text h1 {
+  font-size: 2.25rem !important;
+  line-height: 1.25 !important;
+}
+
+.senior-large-text h2 {
+  font-size: 1.625rem !important;
+  line-height: 1.35 !important;
+}
+
+.senior-large-text h3 {
+  font-size: 1.375rem !important;
+  line-height: 1.4 !important;
+}
+
+.senior-large-text p,
+.senior-large-text span,
+.senior-large-text li,
+.senior-large-text button,
+.senior-large-text input,
+.senior-large-text textarea,
+.senior-large-text select {
+  font-size: 1.08em;
+}
+
+/* Editorial subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F6F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D0CEC4;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A9B8A6;
+}
